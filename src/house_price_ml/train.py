@@ -8,7 +8,7 @@ from pathlib import Path
 
 import joblib
 import pandas as pd
-from sklearn.model_selection import KFold, GridSearchCV, cross_validate
+from sklearn.model_selection import GridSearchCV, KFold, cross_validate
 
 from .data import load_dataset, make_train_test_split, split_features_target
 from .evaluation import regression_metrics

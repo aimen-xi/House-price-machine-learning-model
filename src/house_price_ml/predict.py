@@ -31,7 +31,9 @@ def predict_csv(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate house-price predictions from a CSV file.")
+    parser = argparse.ArgumentParser(
+        description="Generate house-price predictions from a CSV file."
+    )
     parser.add_argument("--model", required=True, help="Path to final_model.joblib")
     parser.add_argument("--input", required=True, help="CSV containing feature columns")
     parser.add_argument("--output", help="Optional CSV path for predictions")
